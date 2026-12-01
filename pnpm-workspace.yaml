@@ -12,8 +12,10 @@ allowBuilds:
 minimumReleaseAge: 10080 # 7 days in minutes
 minimumReleaseAgeExclude:
   - pnpm@12.23.0
+  - cross-spawn@7.1.0
 
 overrides:
+  cross-spawn@>=7.0.0 <7.1.0: ^7.1.0
   minimatch@<11.0.1: ^11.0.1
   semver: '>=7'
   uuid@<14.0.0: '>=14.0.0'
