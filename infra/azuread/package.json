@@ -28,7 +28,7 @@
     "@swc/helpers": "^0.5.24",
     "@types/node": "^26.6.12",
     "regenerator-runtime": "^0.14.1",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2"
   }
 }
