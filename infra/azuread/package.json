@@ -19,12 +19,12 @@
     "upgrade:next": "pnpm add cdktn@next cdktn-cli@next"
   },
   "dependencies": {
-    "@cdktn/provider-azuread": "^18.0.0",
-    "cdktn": "^0.25.2",
+    "@cdktn/provider-azuread": "^18.0.1",
+    "cdktn": "^0.25.3",
     "constructs": "^10.8.1"
   },
   "devDependencies": {
-    "@swc/core": "^1.16.31",
+    "@swc/core": "^1.16.32",
     "@swc/helpers": "^0.5.24",
     "@types/node": "^26.6.12",
     "regenerator-runtime": "^0.14.1",

@@ -12,14 +12,14 @@
     "all": "pnpm lint && pnpm build"
   },
   "devDependencies": {
-    "@types/aws-lambda": "^8.10.165",
+    "@types/aws-lambda": "^8.10.166",
     "@types/node": "^26.6.12",
     "aws-cdk": "^2.1151.0",
     "tsx": "^4.23.16",
     "typescript": "^7.1.2"
   },
   "dependencies": {
-    "@aws-sdk/client-cognito-identity-provider": "^3.1193.0",
+    "@aws-sdk/client-cognito-identity-provider": "^3.1194.0",
     "aws-cdk-lib": "^2.279.0",
     "constructs": "^10.8.1"
   }
